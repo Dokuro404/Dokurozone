@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+    <title>Dokuro</title>
+</head>
+<body>
+    <!-- Heading -->
+    <header class="header-container">
+
+        <!-- navigation bar -->
+        <nav class="navbar">
+            <div class="navbar-logo-container">
+                <a class="navbar-logo" href="index.html"><img class="navbar-logo" src="images/logo.png" alt="logo-picture"></a>
+                <p><a class="navbar-logo-text" href="index.html">Dokuro<span class="logo-text-highlight">Zone</span></a></p>
+            </div>
+            <ul class="navbar-btns-container">
+                <li><a class="btn navbar-login-btn" href="login.html">Login</a></li>
+                <li><a class="btn navbar-register-btn" href="register.html">Register</a></li>
+            </ul>
+        </nav>
+
+        <!-- categories & search bar -->
+        <div class="categories">
+            <ul class="categories-bar">
+                <li><a class="categories-bar-text" href="home.html">Home</a></li>
+                <li><a class="categories-bar-text" href="animes.html">Animes</a></li>
+                <li><a class="categories-bar-text" href="donghua.html">DongHua</a></li>
+                <li><a class="categories-bar-text" href="filter.html">Categories</a></li>
+            </ul>
+            <form class="search-bar-container" action="GET">
+                    <input class="searchbar" type="text" name="search" title="searchbar">
+                    <button class="btn search-bar-btn" type="submit" name="search">Search</button>
+            </form>
+        </div>
+        
+    </header>
+    <!-- main -->
+    <main class="content-container">
+        <!-- Login & Register section -->
+        <section class="login-card">
+            <p class="card-title">Login</p>
+            <form class="login-form" action="GET">
+                <div class="login-input">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" required minlength="10" placeholder="username or email">
+                </div>
+                <div class="login-input">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" required>
+                </div>
+                <div class="login-input">
+                    <input type="checkbox" id="rememberme" name="rememberme">
+                    <label for="rememberme">Remember Me</label>
+                </div>
+                <button class="login-input-btn" type="submit">Login</button>
+            </form>
+            <span>Continue as</span>
+            <ul class="login-card-social-icons">
+                <li><a href=""><img src="images/google.svg" alt="google-logo" width="20px"></a></li>
+                <li><a href=""><img src="images/facebook.svg" alt="facebook-logo" width="20px"></a></li>
+                <li><a href=""><img src="images/letter-g.png" alt="guest-logo" width="20px"></a></li>
+            </ul>
+            <span>don't have an account</span><br>
+            <a href=""><u>Sign Up</u></a>
+        </section>
+        <!-- privacy and policy -->
+        <section class="policy-container">
+            <div class="policy-box">
+                <h5 class="privacy-title">Privacy & Policy</h5>
+                <p class="privacy-text">We respect your privacy and are committed to protecting your personal information. Our website only collects necessary data to improve user experience, provide better services, and ensure smooth access to our anime and donghua content. We do not sell, trade, or share your personal information with third parties without your consent, except when required by law. Any information collected is securely stored and used solely for service-related purposes. By using our website, you agree to this Privacy Policy and our commitment to keeping your data safe.</p>
+            </div>
+            <div class="policy-box">
+                <h5 class="introduction-title">Hi it's me <span class="author-name">DOKURO</span></h5>
+                <p class="introduction-text">Welcome to our anime and donghua streaming platform, created especially for Myanmar viewers. We provide high-quality, high-resolution videos with clear and accurate Myanmar subtitles, so everyone can easily watch, enjoy, and understand every episode. Our site is regularly and timely updated with the latest episodes, ensuring you never miss new releases. Whether you love action, fantasy, romance, or adventure, this is your trusted place to experience anime and donghua smoothly, clearly, and comfortably.</p>
+            </div>
+        </section>
+
+    </main>
+    <!-- Footer -->
+    <footer class="footer">
+        <ul class="footer-info">
+            <li><span class="footer-contents">&copy: Copyrighted</span></li>
+            <li><span class="footer-contents">Contact: +123-456-789</span></li>
+            <li><a class="footer-contents" href="">📧: gamerdokuro1999@gmail.com</a></li>
+            <li><span class="footer-contents">Made by 🤍 with Dokuro</span></li>
+        </ul>
+    </footer>
+
+</body>
+</html>
